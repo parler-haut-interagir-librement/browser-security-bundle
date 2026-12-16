@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7b5bc7053b66b13ff96594a639b60b6f97db385bc95a113f978b947370d08ef0 -->
+<!-- phil-dev source-sha256=8b0d1864e4220ba15922e8499152a8cc5dbf0ab552b27e5a22c88bd250e69867 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,22 @@
 Tous les changements notables de `phil/browser-security-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel` et `symfony/routing` en 8.2.2 : les
+  versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions antérieures, qui ne sont plus
+  acceptées. Les avis corrigés : `symfony/error-handler` `CVE-2026-149630` ; `symfony/http-foundation` `CVE-2026-149603`
+  (élevé), `CVE-2026-149628` (élevé), `CVE-2026-151726` (élevé), `CVE-2026-149601`, `CVE-2026-149602`,
+  `CVE-2026-149622`, `CVE-2026-151222` et `CVE-2026-150267` ; `symfony/http-kernel` `CVE-2026-149617` (élevé),
+  `CVE-2026-149618`, `CVE-2026-149623`, `CVE-2026-149630`, `CVE-2026-149636`, `CVE-2026-149646`, `CVE-2026-150097` et
+  `CVE-2026-151743` ; `symfony/routing` `CVE-2026-149619`, `CVE-2026-149620` et `CVE-2026-149621`.
 
 ## 0.3.0-alpha - 2026-12-11
 
