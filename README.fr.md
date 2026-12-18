@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=4760527d22de24708206cc0c575cb7dfe6b9a14c268a546b0a9f6afcaf19f9bf -->
+<!-- phil-dev source-sha256=4b8b032f45d61affea1f3eb9b88017d497e7bfa682f0c10f67ec4bae9263b587 -->
 # phil/browser-security-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/browser-security-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/browser-security-bundle)
 
 **Les protections qu'une application Symfony demande au navigateur, en un seul bundle : une configuration, ajustable
 page par page.**
@@ -113,9 +115,9 @@ phil_browser_security:
 
 ## Prérequis
 
-PHP 8.5 ou plus récent avec `ctype`, `mbstring`, `sodium` et `uri`, Symfony 8.2 ou plus récent, `phil/rate-limit` et `phil/url`.
-Twig, AssetMapper, le rate limiter, un pool PSR-6, Doctrine DBAL, la console, security-http et `phil/ip-anonymizer` sont
-facultatifs, chacun activant une partie.
+PHP 8.5 ou plus récent avec `ctype`, `mbstring`, `sodium` et `uri`, Symfony 8.2.2 ou plus récent, `phil/rate-limit` et
+`phil/url`. Twig, AssetMapper, le rate limiter, un pool PSR-6, Doctrine DBAL, la console, security-http et
+`phil/ip-anonymizer` sont facultatifs, chacun activant une partie.
 
 ## Contribuer
 

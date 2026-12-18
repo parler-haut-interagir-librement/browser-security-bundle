@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8b0d1864e4220ba15922e8499152a8cc5dbf0ab552b27e5a22c88bd250e69867 -->
+<!-- phil-dev source-sha256=b3ae0103dbeeda0368cf95a03ba2902579c096b4f1489029aa47a5f5269599f0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/browser-security-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.2-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+
+### Sécurité
+
+- Refuse `symfony/security-http` avant la 8.2.2 quand il est installé : le paquet s'en sert à l'exécution quand
+  l'application l'a, et les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/security-http` `CVE-2026-149632` (élevé),
+  `CVE-2026-149629`, `CVE-2026-151728` et `CVE-2026-151739`.
+- Exige `phil/rate-limit` 0.1.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.3.1-alpha - 2026-12-16
 
