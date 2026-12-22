@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b3ae0103dbeeda0368cf95a03ba2902579c096b4f1489029aa47a5f5269599f0 -->
+<!-- phil-dev source-sha256=1601c020ee17a6ea3f6c9b176d84bff9ea539e50fb81fe00de7a132ad668d0ad -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/browser-security-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.3-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/structured-data-bundle` 0.2, la version mineure publiée le 2026-12-18,
+  et aucune plus ancienne.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.3.2-alpha - 2026-12-18
 

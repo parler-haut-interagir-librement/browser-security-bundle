@@ -44,7 +44,7 @@
         "doctrine/orm": "^3.8",
         "phil/ip-anonymizer": "^0.1@dev",
         "phil/rate-limit-bundle": "^0.2@dev || ^0.3@dev",
-        "phil/structured-data-bundle": "^0.1@dev",
+        "phil/structured-data-bundle": "^0.2@dev",
         "phpunit/phpunit": "^13.4",
         "psr/cache": "^3.0",
         "psr/log": "^3.0",
@@ -62,10 +62,11 @@
         "symfony/service-contracts": "^3.8",
         "symfony/twig-bridge": "^8.2",
         "symfony/twig-bundle": "^8.2",
-        "twig/twig": "^3.31.1"
+        "twig/twig": "^3.32.1"
     },
     "conflict": {
-        "symfony/security-http": "<8.2.2"
+        "symfony/security-http": "<8.2.2",
+        "twig/twig": "<3.32.1"
     },
     "suggest": {
         "doctrine/dbal": "For the violations kept in the table phil_csp_report",
