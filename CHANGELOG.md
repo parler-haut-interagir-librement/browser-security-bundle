@@ -6,6 +6,14 @@ All notable changes to `phil/browser-security-bundle` will be documented in this
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.4-alpha - 2026-12-26
+
+### Changed
+
+- The development requirements accept `phil/rate-limit-bundle` 0.4, the minor version its main branch opens, as well as
+  0.3.3.
+- Accepts `phil/rate-limit` 0.2, the minor version its main branch opens, as well as 0.1.3.
+
 ## 0.3.3-alpha - 2026-12-22
 
 ### Changed
